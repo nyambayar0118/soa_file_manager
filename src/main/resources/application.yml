@@ -1,0 +1,20 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: soa-file-manager
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 5MB
+
+spaces:
+  access-key: ${SPACES_ACCESS_KEY:?SPACES_ACCESS_KEY must be set}
+  secret-key: ${SPACES_SECRET_KEY:?SPACES_SECRET_KEY must be set}
+  bucket:     ${SPACES_BUCKET:?SPACES_BUCKET must be set}
+  region:     ${SPACES_REGION:?SPACES_REGION must be set}
+  endpoint:   ${SPACES_ENDPOINT:?SPACES_ENDPOINT must be set}
+
+services:
+  profile: ${PROFILE_SERVICE_URL:http://localhost:8081}
